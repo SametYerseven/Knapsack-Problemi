@@ -1,0 +1,29 @@
+# Python Özel Dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+env/
+venv/
+
+# Yapay Zeka Veri ve Modelleri (Bunlar GitHub'a atılmaz!)
+data/
+models/*.pth
+models/*.pt
+*.ckpt
+
+# IDE ve İşletim Sistemi Dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LaTeX Geçici Dosyaları (Sadece .tex ve .pdf kaynakları önemlidir)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
